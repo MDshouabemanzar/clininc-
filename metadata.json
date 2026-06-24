@@ -1,0 +1,6 @@
+{
+  "name": "Radiant Dental and Medical Clinic",
+  "description": "An elegant, professional application for Radiant Dental and Medical Clinic, allowing patients to book appointments, view medical records, and message doctors directly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
